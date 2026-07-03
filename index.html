@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Campeonatos de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⚽ ArenaManager - Gerenciador de Futebol</h1>
+    </header>
+
+    <nav>
+        <button class="tab-btn active" onclick="openTab('partidas')">Partidas e Eventos</button>
+        <button class="tab-btn" onclick="openTab('tabela')">Pontos Corridos</button>
+        <button class="tab-btn" onclick="openTab('chaveamento')">Chaveamento</button>
+        <button class="tab-btn" onclick="openTab('premios')">Prêmios Individuais</button>
+    </nav>
+
+    <main>
+        <section id="partidas" class="tab-content active">
+            <h2>Criar / Editar Partida</h2>
+            <div class="card">
+                <form id="form-partida">
+                    <input type="text" placeholder="Time Mandante" required>
+                    <input type="number" placeholder="Gols" required min="0">
+                    <span> X </span>
+                    <input type="number" placeholder="Gols" required min="0">
+                    <input type="text" placeholder="Time Visitante" required>
+                    <button type="button" class="btn">Salvar Partida</button>
+                </form>
+                <hr>
+                <h3>Adicionar Evento da Partida</h3>
+                <div class="eventos">
+                    <select>
+                        <option>Gol</option>
+                        <option>Cartão Amarelo</option>
+                        <option>Cartão Vermelho</option>
+                        <option>Gol Impedido</option>
+                    </select>
+                    <input type="text" placeholder="Nome do Jogador">
+                    <input type="number" placeholder="Minuto do jogo">
+                    <button class="btn">Adicionar Evento</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tabela" class="tab-content">
+            <h2>Tabela - Pontos Corridos</h2>
+            <div class="card">
+                <table id="tabela-classificacao">
+                    <thead>
+                        <tr>
+                            <th>Pos</th>
+                            <th>Time</th>
+                            <th>Pts</th>
+                            <th>J</th>
+                            <th>V</th>
+                            <th>E</th>
+                            <th>D</th>
+                            <th>GP</th>
+                            <th>GC</th>
+                            <th>SG</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="chaveamento" class="tab-content">
+            <h2>Fase Eliminatória (Mata-Mata)</h2>
+            <div class="card bracket">
+                <div class="match">
+                    <div>Time A (2)</div>
+                    <div>Time B (1)</div>
+                </div>
+                <div class="match">
+                    <div>Time C (0)</div>
+                    <div>Time D (3)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="premios" class="tab-content">
+            <h2>Prêmios Individuais</h2>
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Prêmio</th>
+                            <th>Jogador</th>
+                            <th>Time</th>
+                            <th>Estatística</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>⚽ Artilheiro</td>
+                            <td>João Silva</td>
+                            <td>Time A</td>
+                            <td>12 Gols</td>
+                        </tr>
+                        <tr>
+                            <td>🧤 Melhor Goleiro</td>
+                            <td>Carlos Santos</td>
+                            <td>Time D</td>
+                            <td>5 Clean Sheets</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
